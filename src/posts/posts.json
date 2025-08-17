@@ -1,0 +1,7 @@
+{
+  "title": "مقالات",
+  "layout": "layouts/post.njk",
+  "defaultTags": ["مقالات"],
+  "permalink": "/posts/{{ page.fileSlug }}/",
+  "templateEngineOverride": "njk,md"
+}

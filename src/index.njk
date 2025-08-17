@@ -1,0 +1,16 @@
+---
+title: الصفحة الرئيسية
+description: مرحباً بكم في موقع ترتيل القرآن الكريم
+---
+{% extends "layouts/page.njk" %}
+
+{% block content %}
+    <h2>مرحبا بكم في ترتيل القرآن الكريم</h2>
+    <p>موقع متخصص في تلاوة وتفسير القرآن الكريم.</p>
+    <hr />
+    <h2>{{ title }}</h2>
+    <p>{{ site.description }}</p>
+    <p>الرابط: <a href="{{ site.url }}">{{ site.url }}</a></p>
+    <p>المؤلف: {{ site.author }}</p>
+    <p>اللغة: {{ site.language }}</p>
+{% endblock %}

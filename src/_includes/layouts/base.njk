@@ -1,0 +1,18 @@
+{# التخطيط الرئيسي #}
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ title }}</title>
+  {% include "../partials/meta.njk" %}
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  {% include "../partials/header.njk" %}
+  <main>
+    {{ content | safe }} {# المحتوى الرئيسي #}
+    {% block content %}{% endblock %}
+  </main>
+  {% include "../partials/footer.njk" %}
+</body>
+</html>

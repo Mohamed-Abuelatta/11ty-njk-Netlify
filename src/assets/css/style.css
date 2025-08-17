@@ -1,0 +1,25 @@
+/* التنسيق الرئيسي */
+body {
+  font-family: 'Cairo', Arial, sans-serif;
+  background: #f9f9f9;
+  color: #222;
+  direction: rtl;
+  margin: 0;
+}
+header, footer {
+  background: #eee;
+  padding: 1em;
+}
+.btn {
+  background: #007bff;
+  color: #fff;
+  padding: 0.5em 1em;
+  border-radius: 4px;
+  text-decoration: none;
+}
+.card {
+  border: 1px solid #ddd;
+  padding: 1em;
+  margin: 1em 0;
+  background: #fff;
+}

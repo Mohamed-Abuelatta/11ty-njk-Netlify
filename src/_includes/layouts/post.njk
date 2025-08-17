@@ -1,0 +1,9 @@
+{# تخطيط المقالات #}
+{% extends "layouts/base.njk" %}
+{% block content %}
+  <article>
+    <h1>{{ title }}</h1>
+    <p>{{ date }}</p>
+    <div>{{ body | safe }}</div>
+  </article>
+{% endblock %}

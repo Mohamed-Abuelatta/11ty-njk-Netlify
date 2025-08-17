@@ -1,0 +1,8 @@
+{# تخطيط الصفحات #}
+{% extends "layouts/base.njk" %}
+{% block content %}
+  <article>
+    <h1>{{ title }}</h1>
+    <div>{{ body | safe }}</div>
+  </article>
+{% endblock %}
